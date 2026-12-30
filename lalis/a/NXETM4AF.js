@@ -1,0 +1,1 @@
+import{a,b,c,d,e,f,g,h,i,j,k,l,m,n,o}from"./QICORK3E.js";import"./UDITPD3M.js";export{e as adjForms,n as cardForms,d as compare,c as fixedAdj,l as formAs,h as formsOf,j as genderOf,m as gradable,f as init,g as nounForms,i as prefixOf,o as sayVerb,k as slotsOf,b as verbForms,a as verbParts};
